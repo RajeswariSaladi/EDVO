@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: edvo
+    runtime: python
+    buildCommand: python -m compileall app.py engine.py
+    startCommand: python app.py
+    healthCheckPath: /api/health
